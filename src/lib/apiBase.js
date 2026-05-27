@@ -1,0 +1,1 @@
+export const BACKEND_API_BASE_URL = "https://quiz.mol6021023.site";
